@@ -1,3 +1,3 @@
 module github.com/invopop/x509tolerant
 
-go 1.19
+go 1.24
